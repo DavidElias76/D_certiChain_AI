@@ -1,0 +1,11 @@
+{
+    "extends": "@tsconfig/node20/tsconfig.json",
+    "compilerOptions": {
+        "outDir": "./dist",
+        "rootDir": "./src",
+        "typeRoots": ["./src/types", "./node_modules/@types"]
+    },
+    "files": ["src/types/express.d.ts"],
+    "include": ["src/**/*.ts"],
+    "exclude": ["node_modules", "dist"]
+}
