@@ -68,6 +68,30 @@
       "inputs": [
         {
           "internalType": "bytes32",
+          "name": "certificateHash",
+          "type": "bytes32"
+        },
+        {
+          "internalType": "bytes32",
+          "name": "institutionId",
+          "type": "bytes32"
+        }
+      ],
+      "name": "getCertificateId",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "certificateId",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes32",
           "name": "institutionId",
           "type": "bytes32"
         },
@@ -221,5 +245,5 @@
   "deployedLinkReferences": {},
   "immutableReferences": {},
   "inputSourceName": "project/contracts/interfaces/ICertificateRegistry.sol",
-  "buildInfoId": "solc-0_8_24-4314eec24f9b1e6ef3bffdd1003cb26afad4b641"
+  "buildInfoId": "solc-0_8_24-4c98dc7931f720ad7c32aed76ea25116522b6295"
 }
